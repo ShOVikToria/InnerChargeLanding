@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InnerCharge — Персоналізований план відновлення сну та стресу</title>
+  <meta name="description" content="Перетворіть сухі цифри сну або 5-секундні теги на конкретний вечірній план відновлення з урахуванням вашого Google Calendar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- БЛОК 1: HERO SECTION -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <nav class="topbar">
+        <a href="#" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>InnerCharge</span>
+        </a>
+        <a href="#waitlist" class="nav-link" data-cta="nav">Ранній доступ</a>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Перетворіть сухі цифри сну або 5-секундні теги на конкретний вечірній план відновлення – з урахуванням вашого Google Calendar</h1>
+        <p class="hero-sub">
+          Для працюючих спеціалістів та студентів із ненормованим графіком. Працює зі смарт-годинником (Garmin / Apple Watch) або повністю без гаджетів – без шаблонних порад і довгих щоденників.
+        </p>
+        <div class="hero-actions">
+          <a href="#waitlist" id="heroCta" class="btn-primary" data-cta="hero">
+            Отримати ранній доступ за $2.5/міс
+          </a>
+          <p class="hero-note">14 днів безкоштовного тесту, без списань зараз</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- БЛОК 2: PROBLEM STATEMENT -->
+    <section class="section" id="problem">
+      <div class="container">
+        <h2 class="section-title">Знайомо, коли годинник зранку показує «низьку енергію», а що робити – незрозуміло?</h2>
+        <div class="grid-3">
+          <article class="card problem-card">
+            <div class="card-icon" aria-hidden="true">⏰</div>
+            <h3>Шаблонні поради не працюють</h3>
+            <p>«Лягайте о 22:00» звучить безглуздо під час нічних змін чи овертаймів.</p>
+          </article>
+
+          <article class="card problem-card">
+            <div class="card-icon" aria-hidden="true">📊</div>
+            <h3>Сухі графіки без пояснень</h3>
+            <p>Ви бачите низький HRV та втому, але не знаєте, яка саме подія дня їх спричинила.</p>
+          </article>
+
+          <article class="card problem-card">
+            <div class="card-icon" aria-hidden="true">⌚</div>
+            <h3>Не носите годинник?</h3>
+            <p>Паперові та електронні щоденники настрою забирають забагато сил увечері, тому закидаються на 3-й день.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 3: SOLUTION TEASER -->
+    <section class="section section-alt" id="solution">
+      <div class="container">
+        <h2 class="section-title">Як InnerCharge вирішує це з першого вечора</h2>
+
+        <!-- Мокап 3 екранів смартфона (реалістичні пропорції ~9:19.5) -->
+        <div class="phones-grid">
+
+          <!-- Телефон 1: Вечірня інструкція -->
+          <div class="phone-col">
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-status">
+                <span>19:00</span>
+                <span>5G · 84%</span>
+              </div>
+              <div class="phone-screen">
+                <div class="app-header">
+                  <span class="app-label">InnerCharge</span>
+                  <span class="app-pill">Вечірній план</span>
+                </div>
+                <div class="metric-box">
+                  <div class="metric-row">
+                    <span>Заряд тіла (Garmin)</span>
+                    <strong class="text-warn">34%</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>HRV · Сон</span>
+                    <strong>41 мс · 5г 40хв</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>Google Calendar</span>
+                    <strong>Нічний реліз + 4 мітинги</strong>
+                  </div>
+                </div>
+                <div class="plan-card">
+                  <div class="plan-title">Що зробити саме сьогодні</div>
+                  <p class="plan-desc">
+                    Рівень навантаження нервової системи занадто високий для інтенсивного спорту після вчорашньої зміни.
+                  </p>
+                  <ul class="plan-list">
+                    <li>Пропустіть вечірнє тренування</li>
+                    <li>Замініть екрани на 30 хв читання або спокійної музики</li>
+                    <li>Останній кофеїн — вже завершено</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="phone-home" aria-hidden="true"></div>
+            </div>
+            <p class="phone-caption">Вечірня інструкція після напруженого дня</p>
+          </div>
+
+          <!-- Телефон 2: 1-клік віджет на екрані блокування -->
+          <div class="phone-col">
+            <div class="phone-frame phone-lock">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-status status-light">
+                <span>16:32</span>
+                <span>5G · 72%</span>
+              </div>
+              <div class="phone-screen lock-screen">
+                <div class="lock-clock">
+                  <div class="lock-date">Четвер, 19 листопада</div>
+                  <div class="lock-time">16:32</div>
+                </div>
+
+                <div class="lock-widget">
+                  <div class="widget-top">
+                    <span>InnerCharge</span>
+                    <span>Календар · щойно завершено</span>
+                  </div>
+                  <div class="widget-q">Як ви почуваєтесь після зустрічі?</div>
+                  <div class="tag-grid" role="group" aria-label="Вибір рівня стресу">
+                    <button type="button" class="tag-btn" data-mood="calm">😌 Спокійно</button>
+                    <button type="button" class="tag-btn" data-mood="moderate">🙂 Помірно</button>
+                    <button type="button" class="tag-btn active" data-mood="tense">😟 Напружено</button>
+                    <button type="button" class="tag-btn" data-mood="exhausted">😫 Виснажено</button>
+                  </div>
+                  <div id="widgetResponse" class="widget-response" aria-live="polite">
+                    Пік напруги зафіксовано. Спробуйте 2-хвилинну дихальну паузу перед наступним завданням.
+                  </div>
+                </div>
+
+                <div class="lock-bottom" aria-hidden="true">
+                  <span class="lock-circle">🔦</span>
+                  <span class="lock-circle">📷</span>
+                </div>
+              </div>
+              <div class="phone-home home-light" aria-hidden="true"></div>
+            </div>
+            <p class="phone-caption">1-клік віджет на екрані блокування (спробуйте натиснути тег)</p>
+          </div>
+
+          <!-- Телефон 3: Тижнева карта виснаження -->
+          <div class="phone-col">
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-status">
+                <span>10:15</span>
+                <span>Wi-Fi · 96%</span>
+              </div>
+              <div class="phone-screen">
+                <div class="app-header">
+                  <span class="app-label">Щотижневий звіт</span>
+                  <span class="app-pill">Неділя</span>
+                </div>
+                <div class="report-summary">
+                  <div class="report-sub">Топ-тригери зниження глибокого сну</div>
+                  <div class="bar-item">
+                    <div class="bar-head">
+                      <span>Вечірні мітинги після 19:00</span>
+                      <strong class="text-danger">-32%</strong>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill fill-danger" style="width: 86%"></div></div>
+                  </div>
+                  <div class="bar-item">
+                    <div class="bar-head">
+                      <span>3+ дзвінки поспіль без пауз</span>
+                      <strong class="text-warn">-24%</strong>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill fill-warn" style="width: 68%"></div></div>
+                  </div>
+                  <div class="bar-item">
+                    <div class="bar-head">
+                      <span>Кава після 15:00</span>
+                      <strong class="text-warn">-15%</strong>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill fill-amber" style="width: 46%"></div></div>
+                  </div>
+                </div>
+                <div class="forecast-box">
+                  <div class="forecast-title">Прогноз на наступний тиждень</div>
+                  <p>У середу 5 зустрічей поспіль. Заплануйте 15-хвилинну паузу о 14:30 для захисту сну.</p>
+                </div>
+              </div>
+              <div class="phone-home" aria-hidden="true"></div>
+            </div>
+            <p class="phone-caption">Тижнева карта виснаження та кореляцій</p>
+          </div>
+
+        </div>
+
+        <!-- 3 ключові вигоди -->
+        <div class="grid-3 benefits-grid">
+          <div class="card benefit-card">
+            <span class="benefit-num">01</span>
+            <h3>Конкретний план на сьогоднішній вечір</h3>
+            <p>Замість банальностей – уже з 1-го дня (Zero-Day Value).</p>
+          </div>
+
+          <div class="card benefit-card">
+            <span class="benefit-num">02</span>
+            <h3>Два режими на вибір</h3>
+            <p>Фоновий автозбір із Garmin / Apple Health АБО 1-клік віджет за 5 секунд без годинника.</p>
+          </div>
+
+          <div class="card benefit-card">
+            <span class="benefit-num">03</span>
+            <h3>Приватна інтеграція Google Calendar</h3>
+            <p>Бачите, які саме робочі мітинги та зміни «вбивають» ваш сон.</p>
+          </div>
+        </div>
+
+        <!-- Бейдж приватності для A/B-тесту (HYP-008: видимий у Варіанті B, прихований у Варіанті A) -->
+        <div id="privacyBadge" class="privacy-badge">
+          <span class="privacy-icon" aria-hidden="true">🔒</span>
+          <span><strong>Приватний режим:</strong> читаємо лише слоти зайнятості, без збереження тексту мітингів.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 4: SOCIAL PROOF -->
+    <section class="section" id="social-proof">
+      <div class="container">
+        <div class="proof-header">
+          <h2 class="section-title">Створено на основі реального досвіду спеціалістів (95,5% опитаних відчувають втому щотижня)</h2>
+          <p class="proof-badge">Приєднуйтеся до першої хвилі закритого тестування</p>
+        </div>
+
+        <div class="grid-2">
+          <blockquote class="card quote-card">
+            <p class="quote-text">
+              «Після нічного деплою годинник показує розбитість. Дякую, Кеп, але що мені робити? Нарешті застосунок пояснює мої дані у моєму графіку»
+            </p>
+            <div class="quote-author">
+              <div class="author-avatar" aria-hidden="true">С</div>
+              <div class="author-info">
+                <div class="author-name">Сергій</div>
+                <div class="author-role">Senior Developer</div>
+              </div>
+            </div>
+          </blockquote>
+
+          <blockquote class="card quote-card">
+            <p class="quote-text">
+              «Не можу носити годинник, а на щоденники немає сил. Фіксація стану за 5 секунд у віджеті після важкого дзвінка – перший трекер, який я не закинула»
+            </p>
+            <div class="quote-author">
+              <div class="author-avatar avatar-alt" aria-hidden="true">О</div>
+              <div class="author-info">
+                <div class="author-name">Ольга</div>
+                <div class="author-role">Project Manager</div>
+              </div>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 5: HOW IT WORKS -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">Як це працює – 4 прості кроки</h2>
+        <div class="grid-4">
+          <div class="card step-card">
+            <div class="step-num">1</div>
+            <h3>Оберіть режим (30 сек)</h3>
+            <p>Підключіть Apple Health / Garmin за 2 кліки або додайте 1-клік віджет на екран.</p>
+          </div>
+
+          <div class="card step-card">
+            <div class="step-num">2</div>
+            <h3>Додайте контекст дня</h3>
+            <p>Увімкніть безпечне зчитування слотів зайнятості з Google Calendar.</p>
+          </div>
+
+          <div class="card step-card">
+            <div class="step-num">3</div>
+            <h3>Отримайте вечірній план</h3>
+            <p>О 19:00 отримайте 1–2 практичні дії для відновлення саме сьогодні.</p>
+          </div>
+
+          <div class="card step-card">
+            <div class="step-num">4</div>
+            <h3>Бачте закономірності</h3>
+            <p>Щонеділі отримуйте звіт «які робочі події забирають найбільше сил».</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 6: CTA SECTION (WAITLIST) -->
+    <section class="section" id="waitlist">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Почніть відновлювати енергію усвідомлено</h2>
+          <p class="cta-sub">
+            Зареєструйтеся зараз, щоб отримати доступ до закритого тестування за фіксованою ціною $2.5/міс.
+          </p>
+
+          <form id="waitlistForm" class="waitlist-form">
+            <div class="form-group">
+              <label for="userName">Ваше ім'я</label>
+              <input type="text" id="userName" name="name" placeholder="Наприклад, Сергій" required>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">Email</label>
+              <input type="email" id="userEmail" name="email" placeholder="name@example.com" required>
+            </div>
+
+            <fieldset class="form-group mode-fieldset">
+              <legend>Оберіть ваш режим користування</legend>
+              <div class="mode-switch">
+                <label class="mode-option">
+                  <input type="radio" name="mode" value="Маю смарт-годинник" required checked>
+                  <span>Маю смарт-годинник</span>
+                </label>
+                <label class="mode-option">
+                  <input type="radio" name="mode" value="Без смарт-годинника" required>
+                  <span>Без смарт-годинника</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <button type="submit" id="submitBtn" class="btn-primary btn-full">
+              Отримати ранній доступ
+            </button>
+          </form>
+
+          <div id="formSuccess" class="form-success" hidden>
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <h3>Заявку прийнято!</h3>
+            <p>
+              За вами закріплено ранній доступ за ціною <strong>$2.5/міс</strong> + <strong>14 днів безкоштовного тесту</strong>
+              (обраний режим: <span id="confirmedMode"></span>).
+            </p>
+            <p class="success-note">Надішлемо запрошення на закриту версію протягом 2 тижнів.</p>
+          </div>
+
+          <p class="cta-note">
+            Надішлемо запрошення на закриту версію протягом 2 тижнів + 14 днів безкоштовного тесту. Жодного спаму.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК 7: FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-container">
+        <h2 class="section-title">Часті запитання</h2>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Чи бачить InnerCharge назви моїх конфіденційних мітингів?</span>
+              <span class="faq-icon" aria-hidden="true">−</span>
+            </button>
+            <div class="faq-a">
+              <p>Ні. Алгоритм зчитує лише часові слоти зайнятості та щільність зустрічей без збереження тексту.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Чи працює додаток без смарт-годинника?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Так, на 100%. Ви фіксуєте стрес за 5 секунд через віджет на екрані.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Скільки коштує підписка?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>$2.5/міс ($30/рік).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Коли я побачу першу користь?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Уже в перший вечір завдяки аналізу поточного тижня календаря.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 InnerCharge</span>
+      <span>HealthTech MVP · Персоналізований моніторинг сну та стресу</span>
+    </div>
+  </footer>
+
+</body>
+</html>
